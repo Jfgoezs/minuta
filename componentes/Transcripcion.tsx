@@ -43,8 +43,11 @@ export function Transcripcion({ lineas, citas, activa }: { lineas: Linea[]; cita
     const panel = linea.closest('.desliza');
     // Al lado del análisis se mueve solo el panel, para no perder el punto que se está leyendo
     if (panel) {
-      const distancia = linea.getBoundingClientRect().top - panel.getBoundingClientRect().top;
-      panel.scrollBy({ top: distancia - (panel.clientHeight - linea.offsetHeight) / 2, behavior });
+      const { top, bottom } = panel.getBoundingClientRect();
+      // El panel puede seguir por debajo de la ventana: se centra en la parte que se ve
+      const visible = Math.min(bottom, window.innerHeight) - top;
+      const distancia = linea.getBoundingClientRect().top - top;
+      panel.scrollBy({ top: distancia - (visible - linea.offsetHeight) / 2, behavior });
     } else {
       linea.scrollIntoView({ block: 'center', behavior });
     }

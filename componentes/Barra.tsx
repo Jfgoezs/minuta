@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { pedir } from './peticion';
+import { Tema } from './Tema';
 
 export function Barra() {
   const ruta = usePathname();
@@ -26,8 +27,9 @@ export function Barra() {
       <Link href="/" className="marca">
         Minuta
       </Link>
-      {nombre && <Link href="/proyectos">Mis proyectos</Link>}
-      {nombre === null && ruta !== '/ingresar' && <Link href="/ingresar">Iniciar sesión</Link>}
+      <Tema />
+      {nombre && <Link href="/proyectos" className="boton">Mis proyectos</Link>}
+      {nombre === null && ruta !== '/ingresar' && <Link href="/ingresar" className="boton principal">Iniciar sesión</Link>}
     </nav>
   );
 }

@@ -1,9 +1,18 @@
 export type Dibujo = { svg: string; width: number; height: number };
 export type Imagen = { datos: Uint8Array; ancho: number; alto: number };
 
-export async function dibujar(id: string, codigo: string, oscuro = false): Promise<Dibujo> {
+// Colores para Word. En pantalla los reemplazan las variables --mermaid-* de globals.css
+const COLORES = {
+  primaryColor: '#f0e3cc',
+  primaryBorderColor: '#1b4532',
+  primaryTextColor: '#14251d',
+  lineColor: '#1b4532',
+  background: '#ffffff',
+};
+
+export async function dibujar(id: string, codigo: string): Promise<Dibujo> {
   const { default: mermaid } = await import('mermaid');
-  return mermaid.render(id, codigo, { config: { securityLevel: 'strict', theme: oscuro ? 'dark' : 'neutral' } });
+  return mermaid.render(id, codigo, { config: { securityLevel: 'strict', theme: 'base', themeVariables: COLORES } });
 }
 
 export async function aPng({ svg, width, height }: Dibujo): Promise<Imagen> {

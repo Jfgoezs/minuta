@@ -10,7 +10,8 @@ export const esquemaRegistro = z.object({
 });
 
 export const esquemaIngreso = z.object({
-  correo,
+  // Sin exigir formato: si no existe, la respuesta es la misma que con una clave equivocada
+  correo: z.string('Escribe tu correo.').trim().toLowerCase().min(1, 'Escribe tu correo.').max(254, 'Correo o contraseña incorrectos.'),
   clave: z.string('Escribe tu contraseña.').min(1, 'Escribe tu contraseña.').max(128, 'Correo o contraseña incorrectos.'),
 });
 

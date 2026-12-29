@@ -29,7 +29,7 @@ export function Ingreso() {
     <>
       <h1>{nueva ? 'Crear cuenta' : 'Iniciar sesión'}</h1>
       <p>Con una cuenta tus análisis quedan guardados y puedes hacer hasta 3 al día.</p>
-      <form className="cuenta" onSubmit={enviar} noValidate>
+      <form className="formulario" onSubmit={enviar} noValidate>
         {nueva && (
           <label>
             Nombre

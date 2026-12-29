@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
-import { Atkinson_Hyperlegible_Next } from 'next/font/google';
+import { Archivo } from 'next/font/google';
 import type { ReactNode } from 'react';
 import { Barra } from '@/componentes/Barra';
+import { PREPARAR_TEMA } from '@/lib/tema';
 import './globals.css';
 
-const fuente = Atkinson_Hyperlegible_Next({ subsets: ['latin'], variable: '--fuente', adjustFontFallback: false });
+const fuente = Archivo({ subsets: ['latin'], axes: ['wdth'], variable: '--fuente' });
 
 export const metadata: Metadata = {
   title: 'Minuta | De reunión a requerimientos',
@@ -13,7 +14,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="es" className={fuente.variable}>
+    <html lang="es" className={fuente.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: PREPARAR_TEMA }} />
+      </head>
       <body>
         <Barra />
         {children}

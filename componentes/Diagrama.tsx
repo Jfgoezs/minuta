@@ -1,31 +1,23 @@
 'use client';
 
-import { useEffect, useId, useState, useSyncExternalStore } from 'react';
+import { useEffect, useId, useState } from 'react';
 import { dibujar } from '@/lib/mermaid';
-
-const CONSULTA = '(prefers-color-scheme: dark)';
-const suscribir = (avisar: () => void) => {
-  const consulta = window.matchMedia(CONSULTA);
-  consulta.addEventListener('change', avisar);
-  return () => consulta.removeEventListener('change', avisar);
-};
 
 export function Diagrama({ codigo, nombre }: { codigo: string; nombre: string }) {
   const id = `d${useId().replace(/\W/g, '')}`;
-  const oscuro = useSyncExternalStore(suscribir, () => window.matchMedia(CONSULTA).matches, () => false);
   const [svg, setSvg] = useState('');
   const [fallo, setFallo] = useState(false);
 
   useEffect(() => {
     let vigente = true;
-    dibujar(id, codigo, oscuro).then(
+    dibujar(id, codigo).then(
       ({ svg: dibujo }) => vigente && setSvg(dibujo),
       () => vigente && setFallo(true)
     );
     return () => {
       vigente = false;
     };
-  }, [id, codigo, oscuro]);
+  }, [id, codigo]);
 
   return (
     <>
