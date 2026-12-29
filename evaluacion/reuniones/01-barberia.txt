@@ -1,0 +1,12 @@
+Julián: Hoy anotamos los turnos en una hoja y siempre se nos cruzan.
+Sara: ¿Qué debería poder hacer el cliente?
+Julián: Que escoja barbero, día y hora desde el celular.
+Kevin: Y que le llegue un recordatorio por WhatsApp dos horas antes, porque muchos no llegan.
+Julián: Si alguien falta tres veces, ya no puede reservar por la app, le toca llamar.
+Sara: ¿Cuánto dura un turno?
+Julián: Cada turno dura 30 minutos.
+Kevin: Para mí cada turno tiene que ser de 45 minutos, en 30 no alcanzo.
+Julián: Eso lo hablamos después.
+Sara: ¿Quieren vender productos en la app?
+Julián: No, por ahora no.
+Kevin: Yo quisiera ver mi agenda del día apenas llego.

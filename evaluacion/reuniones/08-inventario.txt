@@ -1,0 +1,13 @@
+Beatriz: En la ferretería nunca sabemos qué se está acabando hasta que se acaba.
+Simón: ¿Quieren una alerta?
+Beatriz: Sí, cuando un producto baje de su cantidad mínima, que me avise.
+Wilson: La mínima es distinta para cada producto, la pongo yo.
+Simón: ¿Cómo registran las ventas?
+Wilson: Con lector de código de barras, y que descuente solo del inventario.
+Beatriz: Los descuentos de más del 10 por ciento los tengo que autorizar yo.
+Simón: ¿Cuántas bodegas tienen?
+Wilson: Dos, y necesito pasar mercancía de una a la otra.
+Beatriz: Al final del día quiero el total vendido por cada empleado.
+Simón: ¿Factura electrónica?
+Beatriz: Toca, pero no sabemos con qué proveedor.
+Wilson: Sería chévere un robot que acomode los tornillos, jajaja.

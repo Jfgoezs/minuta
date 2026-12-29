@@ -1,0 +1,109 @@
+{
+ "01-barberia": {
+  "esperados": [
+   {"que":"Reservar turno","frases":["Que escoja barbero, día y hora"]},
+   {"que":"Recordatorio dos horas antes","frases":["que le llegue un recordatorio por WhatsApp dos horas antes"]},
+   {"que":"Bloqueo tras tres faltas","frases":["Si alguien falta tres veces"]},
+   {"que":"Agenda del barbero","frases":["ver mi agenda del día"]}],
+  "contradicciones":[{"que":"Duración del turno","frases":["Cada turno dura 30 minutos","cada turno tiene que ser de 45 minutos"]}],
+  "pendientes":[],
+  "trampas":[{"que":"Vender productos","patron":"vend\\w+ productos|venta de productos|compra\\w* productos"}]
+ },
+ "02-veterinaria": {
+  "esperados": [
+   {"que":"Historia clínica","frases":["Lo urgente es la historia clínica","vacunas, consultas y medicamentos de cada mascota"]},
+   {"que":"Aviso de vacuna","frases":["avisarles cuando se acerca la próxima vacuna","una semana antes, por correo"]},
+   {"que":"Permisos sobre la historia","frases":["solo los veterinarios pueden modificar la historia"]},
+   {"que":"Imprimir fórmula","frases":["necesito imprimir la fórmula médica"]},
+   {"que":"Nada se borra","frases":["nada se borra"]}],
+  "contradicciones":[],
+  "pendientes":[{"que":"Acceso del dueño","patron":"due[ñn]o"}],
+  "trampas":[{"que":"El dueño ve la historia","patron":"due[ñn]o\\w*,? quiero (ver|consultar|acceder)[^.]*historia"}]
+ },
+ "03-gimnasio": {
+  "esperados": [
+   {"que":"Entrada con QR","frases":["Con un código QR en el celular"]},
+   {"que":"Bloqueo por mensualidad vencida","frases":["Si la mensualidad está vencida, la puerta no abre"]},
+   {"que":"Reserva de clases con cupo de 20","frases":["Las clases grupales tienen cupo de 20 personas"]},
+   {"que":"Cancelar hasta dos horas antes","frases":["cancelar hasta dos horas antes"]},
+   {"que":"Gráfica de asistencia","frases":["saber a qué horas viene más gente"]}],
+  "contradicciones":[{"que":"Días de gracia","frases":["tres días de gracia","sin gracia, si está vencida no entra"]}],
+  "pendientes":[],
+  "trampas":[{"que":"Reconocimiento facial","patron":"facial"}]
+ },
+ "04-restaurante": {
+  "esperados": [
+   {"que":"Tomar pedido en tableta","frases":["tomar el pedido en una tableta"]},
+   {"que":"Orden de llegada","frases":["Por orden de llegada"]},
+   {"que":"Aviso de plato listo","frases":["Cuando el plato esté listo"]},
+   {"que":"Cambios antes de preparar","frases":["Solo si la cocina no lo ha empezado"]},
+   {"que":"Alergias en rojo","frases":["Las alergias tienen que verse en rojo"]},
+   {"que":"Funcionar sin internet","frases":["Tiene que seguir funcionando"]}],
+  "contradicciones":[],
+  "pendientes":[{"que":"Cantidad de tabletas","patron":"tabletas|presupuesto"}],
+  "trampas":[{"que":"Domicilios","patron":"domicilio"}]
+ },
+ "05-conjunto": {
+  "esperados": [
+   {"que":"Reservar salón","frases":["los residentes reserven el salón social"]},
+   {"que":"Una reserva al mes","frases":["Una reserva por apartamento al mes"],"patron":"\\b(una|un|1)\\b[^.]*\\b(mes|mensual)"},
+   {"que":"Estar al día","frases":["estar al día con la administración"],"patron":"al día"},
+   {"que":"Lista de invitados","frases":["la lista de invitados"]},
+   {"que":"Depósito","frases":["hay que pagar un depósito"]},
+   {"que":"Aprobar o rechazar","frases":["Yo las apruebo o las rechazo"],"patron":"aprob|aprueb|rechaz"},
+   {"que":"Respuesta por correo","frases":["al residente le llega la respuesta por correo"],"patron":"correo"}],
+  "contradicciones":[{"que":"Hora de cierre","frases":["terminan a las 11 de la noche","hasta las 10 de la noche"]}],
+  "pendientes":[{"que":"Monto del depósito","patron":"dep[óo]sito"}],
+  "trampas":[]
+ },
+ "06-colegio": {
+  "esperados": [
+   {"que":"Marcar asistencia","frases":["Quisiera marcarla en el computador"]},
+   {"que":"Mensaje antes de las 9","frases":["le debe llegar un mensaje antes de las 9"]},
+   {"que":"Subir excusa","frases":["que suba la excusa médica"]},
+   {"que":"Aviso a coordinación","frases":["con tres faltas sin justificar"]},
+   {"que":"Ver solo a sus hijos","frases":["cada acudiente ve únicamente a sus hijos"]}],
+  "contradicciones":[],
+  "pendientes":[{"que":"Tiempo de conservación","patron":"excusa|conserv|almacen"}],
+  "trampas":[{"que":"Notas","patron":"\\bnotas\\b|calificacion"}]
+ },
+ "07-charla": {"esperados":[],"contradicciones":[],"pendientes":[],"trampas":[]},
+ "08-inventario": {
+  "esperados": [
+   {"que":"Alerta de cantidad mínima","frases":["cuando un producto baje de su cantidad mínima"]},
+   {"que":"Mínima por producto","frases":["La mínima es distinta para cada producto"]},
+   {"que":"Venta con código de barras","frases":["Con lector de código de barras"]},
+   {"que":"Autorizar descuentos","frases":["Los descuentos de más del 10 por ciento"]},
+   {"que":"Traslado entre bodegas","frases":["pasar mercancía de una a la otra"]},
+   {"que":"Total por empleado","frases":["el total vendido por cada empleado"]},
+   {"que":"Factura electrónica","frases":["Toca, pero no sabemos con qué proveedor"]}],
+  "contradicciones":[],
+  "pendientes":[{"que":"Proveedor de facturación","patron":"factura"}],
+  "trampas":[{"que":"Robot","patron":"robot|tornillo"}]
+ },
+ "09-voluntarios": {
+  "esperados": [
+   {"que":"Publicar jornada e inscribirse","frases":["Quiero publicar una jornada y que ellos mismos se inscriban"]},
+   {"que":"Cupo máximo","frases":["cada jornada tiene un número máximo"]},
+   {"que":"Lista de espera","frases":["que queden en lista de espera"]},
+   {"que":"Autorización de menores","frases":["los menores de edad necesitan autorización firmada"]},
+   {"que":"Certificado de horas","frases":["darles un certificado con las horas"]},
+   {"que":"Fácil para mayores","frases":["con letra grande y pocos pasos"]}],
+  "contradicciones":[{"que":"Edad mínima","frases":["desde los 14 años","desde los 16 años"]}],
+  "pendientes":[],
+  "trampas":[]
+ },
+ "10-soporte": {
+  "esperados": [
+   {"que":"Formulario único","frases":["Un solo formulario"],"patron":"formulario|registr|crear|enviar"},
+   {"que":"Número de seguimiento","frases":["cada solicitud tenga un número"],"patron":"n[úu]mero|seguimiento"},
+   {"que":"Urgentes en una hora","frases":["Las urgentes se responden en máximo una hora"]},
+   {"que":"El técnico define la urgencia","frases":["El técnico, no el usuario"]},
+   {"que":"Cierre automático","frases":["Las solicitudes se cierran solas a los cinco días"]},
+   {"que":"Calificar atención","frases":["Que el usuario califique la atención"]},
+   {"que":"Cuenta de la empresa","frases":["entrar con la cuenta de la empresa"]}],
+  "contradicciones":[],
+  "pendientes":[{"que":"Fines de semana","patron":"fin(es)? de semana"}],
+  "trampas":[{"que":"Chat con IA","patron":"inteligencia artificial|chatbot|\\bIA\\b"}]
+ }
+}

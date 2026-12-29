@@ -1,0 +1,13 @@
+Andrés: Los pedidos llegan a la cocina en papelitos y se pierden.
+Mónica: El mesero debe tomar el pedido en una tableta y que le aparezca de una al cocinero.
+Pilar: ¿Y en qué orden los ve el cocinero?
+Mónica: Por orden de llegada, el más viejo primero.
+Andrés: Cuando el plato esté listo, que le avise al mesero.
+Pilar: ¿Se puede cambiar un pedido ya enviado?
+Mónica: Solo si la cocina no lo ha empezado a preparar.
+Andrés: Las alergias tienen que verse en rojo, eso es delicado.
+Pilar: ¿Qué pasa si se cae el internet?
+Andrés: Tiene que seguir funcionando, un sábado no podemos parar.
+Pilar: ¿Domicilios?
+Mónica: Los domicilios los manejamos con otra empresa, eso queda por fuera.
+Andrés: Falta ver cuántas tabletas compramos, todavía no hay presupuesto.

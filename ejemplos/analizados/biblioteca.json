@@ -1,0 +1,461 @@
+{
+  "titulo": "Sistema de gestión de préstamos de biblioteca",
+  "resumen": "Reunión para definir los requerimientos del sistema que reemplazará el cuaderno de préstamos de la biblioteca. Se acordó registrar préstamos, generar reportes mensuales, enviar avisos de atraso, permitir búsquedas públicas y aplicar reglas de préstamo y privacidad.",
+  "lineas": [
+    {
+      "numero": 1,
+      "hablante": "Laura (Biblioteca)",
+      "texto": "Gracias por venir. Hoy los préstamos se anotan en un cuaderno, y cuando se llena o se pierde no sabemos quién tiene qué libro."
+    },
+    {
+      "numero": 2,
+      "hablante": "Marcos (Sistemas)",
+      "texto": "¿Qué es lo primero que debería resolver el sistema?"
+    },
+    {
+      "numero": 3,
+      "hablante": "Laura (Biblioteca)",
+      "texto": "Necesito registrar cada préstamo con el nombre del lector, el libro y la fecha."
+    },
+    {
+      "numero": 4,
+      "hablante": "Marcos (Sistemas)",
+      "texto": "¿Y quién lo registra? ¿El lector puede hacerlo solo?"
+    },
+    {
+      "numero": 5,
+      "hablante": "Laura (Biblioteca)",
+      "texto": "No, solo el personal de la biblioteca. Los lectores no registran nada."
+    },
+    {
+      "numero": 6,
+      "hablante": "Marcos (Sistemas)",
+      "texto": "Perfecto. ¿Por cuánto tiempo se presta un libro?"
+    },
+    {
+      "numero": 7,
+      "hablante": "Laura (Biblioteca)",
+      "texto": "Son 15 días. Y nadie puede tener más de tres libros al mismo tiempo."
+    },
+    {
+      "numero": 8,
+      "hablante": "Diana (Dirección)",
+      "texto": "A mí me interesa ver cada mes cuáles son los libros más prestados, para decidir qué comprar."
+    },
+    {
+      "numero": 9,
+      "hablante": "Marcos (Sistemas)",
+      "texto": "¿Ese reporte lo quiere en pantalla o para descargar?"
+    },
+    {
+      "numero": 10,
+      "hablante": "Diana (Dirección)",
+      "texto": "Las dos cosas, en pantalla y en Excel."
+    },
+    {
+      "numero": 11,
+      "hablante": "Laura (Biblioteca)",
+      "texto": "Otra cosa: cuando alguien se atrasa hay que avisarle por correo. Hoy llamamos uno por uno y perdemos la mañana."
+    },
+    {
+      "numero": 12,
+      "hablante": "Diana (Dirección)",
+      "texto": "Y cobrarle una multa. El valor todavía no lo hemos definido, eso lo aprueba el comité."
+    },
+    {
+      "numero": 13,
+      "hablante": "Marcos (Sistemas)",
+      "texto": "Lo dejo anotado. ¿Los lectores pueden buscar libros por su cuenta?"
+    },
+    {
+      "numero": 14,
+      "hablante": "Laura (Biblioteca)",
+      "texto": "Sí, que busquen por título o autor desde el celular y vean si está disponible, sin tener que iniciar sesión."
+    },
+    {
+      "numero": 15,
+      "hablante": "Diana (Dirección)",
+      "texto": "Ojo con algo, el reglamento nuevo dice que el préstamo es de 8 días."
+    },
+    {
+      "numero": 16,
+      "hablante": "Laura (Biblioteca)",
+      "texto": "Eso tendríamos que revisarlo, no me había llegado."
+    },
+    {
+      "numero": 17,
+      "hablante": "Marcos (Sistemas)",
+      "texto": "De mi parte, la búsqueda debe responder en menos de dos segundos. Si es lenta, nadie la usa."
+    },
+    {
+      "numero": 18,
+      "hablante": "Laura (Biblioteca)",
+      "texto": "Y si un lector tiene un préstamo vencido, no se le presta otro hasta que devuelva."
+    },
+    {
+      "numero": 19,
+      "hablante": "Marcos (Sistemas)",
+      "texto": "¿Qué pasa con los datos de los lectores?"
+    },
+    {
+      "numero": 20,
+      "hablante": "Diana (Dirección)",
+      "texto": "Los datos personales solo los puede ver el personal. Es un tema delicado."
+    },
+    {
+      "numero": 21,
+      "hablante": "Marcos (Sistemas)",
+      "texto": "Bien. ¿Para cuándo lo necesitan?"
+    },
+    {
+      "numero": 22,
+      "hablante": "Diana (Dirección)",
+      "texto": "Idealmente antes de que empiece el semestre, pero después confirmamos la fecha."
+    }
+  ],
+  "actores": [
+    {
+      "nombre": "Personal de la biblioteca",
+      "descripcion": "Registra los préstamos y es el único autorizado para ver los datos personales de los lectores."
+    },
+    {
+      "nombre": "Lector",
+      "descripcion": "Busca libros por título o autor y consulta su disponibilidad sin iniciar sesión."
+    },
+    {
+      "nombre": "Dirección",
+      "descripcion": "Consulta y descarga el reporte mensual de libros más prestados para decidir compras."
+    }
+  ],
+  "requerimientos": [
+    {
+      "id": "RF-01",
+      "tipo": "funcional",
+      "titulo": "Registrar préstamos de libros",
+      "historia": "Como personal de la biblioteca, quiero registrar cada préstamo con el nombre del lector, el libro y la fecha para saber quién tiene cada libro.",
+      "criterios": [
+        "El registro de préstamo guarda el nombre del lector, el libro y la fecha.",
+        "Solo el personal de la biblioteca puede realizar el registro."
+      ],
+      "citas": [
+        {
+          "linea": 3,
+          "texto": "Necesito registrar cada préstamo con el nombre del lector, el libro y la fecha."
+        },
+        {
+          "linea": 5,
+          "texto": "solo el personal de la biblioteca. Los lectores no registran nada."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "id": "RF-02",
+      "tipo": "funcional",
+      "titulo": "Generar reporte mensual de libros más prestados",
+      "historia": "Como Dirección, quiero ver cada mes los libros más prestados en pantalla y en Excel para decidir qué comprar.",
+      "criterios": [
+        "El reporte muestra los libros más prestados de forma mensual.",
+        "El reporte se puede visualizar en pantalla.",
+        "El reporte se puede descargar en formato Excel."
+      ],
+      "citas": [
+        {
+          "linea": 8,
+          "texto": "ver cada mes cuáles son los libros más prestados, para decidir qué comprar."
+        },
+        {
+          "linea": 10,
+          "texto": "Las dos cosas, en pantalla y en Excel."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "id": "RF-03",
+      "tipo": "funcional",
+      "titulo": "Enviar aviso por correo ante atrasos",
+      "historia": "Como personal de la biblioteca, quiero que el sistema avise por correo a los lectores atrasados para evitar llamarlos uno por uno.",
+      "criterios": [
+        "El sistema envía una notificación por correo electrónico cuando un lector tiene un préstamo atrasado."
+      ],
+      "citas": [
+        {
+          "linea": 11,
+          "texto": "cuando alguien se atrasa hay que avisarle por correo."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "id": "RF-04",
+      "tipo": "funcional",
+      "titulo": "Buscar libros y consultar disponibilidad",
+      "historia": "Como lector, quiero buscar libros por título o autor desde el celular y ver su disponibilidad sin iniciar sesión para encontrar libros por mi cuenta.",
+      "criterios": [
+        "La búsqueda permite filtrar por título o por autor.",
+        "Los resultados muestran si el libro está disponible.",
+        "No se requiere iniciar sesión para realizar la búsqueda.",
+        "La interfaz funciona desde dispositivos celulares."
+      ],
+      "citas": [
+        {
+          "linea": 14,
+          "texto": "que busquen por título o autor desde el celular y vean si está disponible, sin tener que iniciar sesión."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "id": "RNF-01",
+      "tipo": "no_funcional",
+      "titulo": "Tiempo de respuesta de la búsqueda",
+      "historia": "Como lector, quiero que la búsqueda responda en menos de dos segundos para usar el catálogo sin demoras.",
+      "criterios": [
+        "Las consultas de búsqueda de libros responden en menos de dos segundos."
+      ],
+      "citas": [
+        {
+          "linea": 17,
+          "texto": "la búsqueda debe responder en menos de dos segundos."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "id": "RNF-02",
+      "tipo": "no_funcional",
+      "titulo": "Restringir acceso a datos personales",
+      "historia": "Como Dirección, quiero que los datos personales de los lectores solo sean visibles para el personal para proteger información delicada.",
+      "criterios": [
+        "Solo el personal de la biblioteca puede visualizar los datos personales de los lectores."
+      ],
+      "citas": [
+        {
+          "linea": 20,
+          "texto": "Los datos personales solo los puede ver el personal."
+        }
+      ],
+      "conRespaldo": true
+    }
+  ],
+  "reglas": [
+    {
+      "id": "RN-01",
+      "texto": "Los lectores no pueden registrar préstamos por su cuenta.",
+      "citas": [
+        {
+          "linea": 5,
+          "texto": "Los lectores no registran nada."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "id": "RN-02",
+      "texto": "La duración del préstamo de un libro es por confirmar (15 días según Biblioteca u 8 días según el reglamento nuevo).",
+      "citas": [
+        {
+          "linea": 7,
+          "texto": "Son 15 días."
+        },
+        {
+          "linea": 15,
+          "texto": "el reglamento nuevo dice que el préstamo es de 8 días."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "id": "RN-03",
+      "texto": "Ningún lector puede tener más de tres libros prestados al mismo tiempo.",
+      "citas": [
+        {
+          "linea": 7,
+          "texto": "nadie puede tener más de tres libros al mismo tiempo."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "id": "RN-04",
+      "texto": "A los lectores con préstamos atrasados se les debe cobrar una multa de valor por definir.",
+      "citas": [
+        {
+          "linea": 12,
+          "texto": "Y cobrarle una multa. El valor todavía no lo hemos definido"
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "id": "RN-05",
+      "texto": "Si un lector tiene un préstamo vencido, no se le puede prestar otro libro hasta que lo devuelva.",
+      "citas": [
+        {
+          "linea": 18,
+          "texto": "si un lector tiene un préstamo vencido, no se le presta otro hasta que devuelva."
+        }
+      ],
+      "conRespaldo": true
+    }
+  ],
+  "contradicciones": [
+    {
+      "tema": "Duración del préstamo",
+      "detalle": "Laura (Biblioteca) dijo que el préstamo es de 15 días, mientras que Diana (Dirección) señaló que el reglamento nuevo establece que el préstamo es de 8 días.",
+      "pregunta": "¿La duración oficial del préstamo será de 15 días o de 8 días según el reglamento nuevo?",
+      "citaA": {
+        "linea": 7,
+        "texto": "Son 15 días."
+      },
+      "citaB": {
+        "linea": 15,
+        "texto": "el reglamento nuevo dice que el préstamo es de 8 días."
+      }
+    }
+  ],
+  "pendientes": [
+    {
+      "tema": "Valor y reglas de la multa",
+      "pregunta": "¿Cuál es el valor de la multa por atraso y cómo se calculará (por día, fija, tope máximo)?",
+      "responsable": "Diana",
+      "citas": [
+        {
+          "linea": 12,
+          "texto": "El valor todavía no lo hemos definido, eso lo aprueba el comité."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "tema": "Fecha de entrega del proyecto",
+      "pregunta": "¿Cuál es la fecha exacta de inicio del semestre y la fecha límite de entrega?",
+      "responsable": "Diana",
+      "citas": [
+        {
+          "linea": 22,
+          "texto": "Idealmente antes de que empiece el semestre, pero después confirmamos la fecha."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "tema": "Registro de devoluciones",
+      "pregunta": "¿Cómo se registrará la devolución de un libro en el sistema para liberar el cupo y validar si hay atrasos?",
+      "responsable": "Laura",
+      "citas": [
+        {
+          "linea": 18,
+          "texto": "no se le presta otro hasta que devuelva."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "tema": "Correo electrónico del lector",
+      "pregunta": "¿El registro de préstamos o lectores incluirá el correo electrónico necesario para enviar los avisos de atraso?",
+      "responsable": "Laura",
+      "citas": [
+        {
+          "linea": 3,
+          "texto": "registrar cada préstamo con el nombre del lector, el libro y la fecha."
+        },
+        {
+          "linea": 11,
+          "texto": "cuando alguien se atrasa hay que avisarle por correo."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "tema": "Reglas del aviso por correo",
+      "pregunta": "¿Con qué frecuencia y en qué momento exacto se envía el correo de atraso (al vencer, cada día, etc.)?",
+      "responsable": "Laura",
+      "citas": [
+        {
+          "linea": 11,
+          "texto": "cuando alguien se atrasa hay que avisarle por correo."
+        }
+      ],
+      "conRespaldo": true
+    },
+    {
+      "tema": "Definición de datos personales y autenticación",
+      "pregunta": "¿Qué datos específicos del lector se consideran personales y cómo se autenticará el personal para acceder a ellos?",
+      "responsable": "Diana",
+      "citas": [
+        {
+          "linea": 20,
+          "texto": "Los datos personales solo los puede ver el personal."
+        }
+      ],
+      "conRespaldo": true
+    }
+  ],
+  "entidades": [
+    {
+      "nombre": "Libro",
+      "atributos": [
+        "id_libro",
+        "titulo",
+        "autor",
+        "disponible"
+      ]
+    },
+    {
+      "nombre": "Lector",
+      "atributos": [
+        "id_lector",
+        "nombre",
+        "correo"
+      ]
+    },
+    {
+      "nombre": "Personal",
+      "atributos": [
+        "id_personal",
+        "nombre",
+        "correo",
+        "rol"
+      ]
+    },
+    {
+      "nombre": "Prestamo",
+      "atributos": [
+        "id_prestamo",
+        "fecha_prestamo",
+        "fecha_vencimiento",
+        "fecha_devolucion",
+        "estado"
+      ]
+    },
+    {
+      "nombre": "Multa",
+      "atributos": [
+        "id_multa",
+        "monto",
+        "pagada",
+        "fecha_generacion"
+      ]
+    },
+    {
+      "nombre": "Notificacion",
+      "atributos": [
+        "id_notificacion",
+        "fecha_envio",
+        "tipo",
+        "estado_envio"
+      ]
+    }
+  ],
+  "diagramas": {
+    "proceso": "flowchart TD\n  n1([\"Solicitud de préstamo en biblioteca\"])\n  n2[\"Personal identifica lector y libro\"]\n  n3{\"Lector sin atrasos y menos de tres\"}\n  n4{\"Libro disponible para préstamo\"}\n  n5([\"Préstamo rechazado\"])\n  n6[\"Registrar préstamo y actualizar disponibilidad\"]\n  n7{\"Préstamo devuelto antes de vencer\"}\n  n8([\"Préstamo finalizado correctamente\"])\n  n9[\"Enviar aviso de atraso y generar multa\"]\n  n1 --> n2\n  n2 --> n3\n  n3 -->|\"Sí\"| n4\n  n3 -->|\"No\"| n5\n  n4 -->|\"Sí\"| n6\n  n4 -->|\"No\"| n5\n  n6 --> n7\n  n7 -->|\"Sí\"| n8\n  n7 -->|\"No\"| n9\n  n9 --> n8",
+    "datos": "erDiagram\n  Libro {\n    campo id_libro\n    campo titulo\n    campo autor\n    campo disponible\n  }\n  Lector {\n    campo id_lector\n    campo nombre\n    campo correo\n  }\n  Personal {\n    campo id_personal\n    campo nombre\n    campo correo\n    campo rol\n  }\n  Prestamo {\n    campo id_prestamo\n    campo fecha_prestamo\n    campo fecha_vencimiento\n    campo fecha_devolucion\n    campo estado\n  }\n  Multa {\n    campo id_multa\n    campo monto\n    campo pagada\n    campo fecha_generacion\n  }\n  Notificacion {\n    campo id_notificacion\n    campo fecha_envio\n    campo tipo\n    campo estado_envio\n  }\n  Lector ||--o{ Prestamo : \"solicita\"\n  Libro ||--o{ Prestamo : \"incluido_en\"\n  Personal ||--o{ Prestamo : \"registra\"\n  Prestamo ||--|| Multa : \"genera\"\n  Prestamo ||--o{ Notificacion : \"origina\""
+  },
+  "metricas": {
+    "tokens": 8420,
+    "citasTotales": 23,
+    "citasDescartadas": 0
+  }
+}

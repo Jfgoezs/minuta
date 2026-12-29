@@ -1,0 +1,11 @@
+[10:01] Dra. Rojas: Lo urgente es la historia clínica, hoy está en carpetas y se pierden
+[10:02] Iván: ¿Qué guarda la historia?
+[10:02] Dra. Rojas: vacunas, consultas y medicamentos de cada mascota
+[10:04] Lina: a los dueños hay que avisarles cuando se acerca la próxima vacuna
+[10:04] Iván: ¿con cuánta anticipación?
+[10:05] Lina: una semana antes, por correo
+[10:06] Dra. Rojas: solo los veterinarios pueden modificar la historia, recepción únicamente la consulta
+[10:07] Iván: ¿el dueño puede ver la historia de su mascota?
+[10:08] Dra. Rojas: mmm, no sé, eso tengo que consultarlo con la abogada
+[10:09] Lina: también necesito imprimir la fórmula médica con el logo
+[10:10] Dra. Rojas: y nada se borra, si hay un error se agrega una corrección y queda el registro

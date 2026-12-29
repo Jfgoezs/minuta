@@ -1,0 +1,13 @@
+Rectora: Los papás se quejan de que se enteran tarde de las inasistencias.
+Diego: ¿Cómo toman asistencia hoy?
+Prof. Marín: En una planilla. Quisiera marcarla en el computador, por curso.
+Rectora: Si el estudiante no llega, al acudiente le debe llegar un mensaje antes de las 9 de la mañana.
+Diego: ¿El acudiente puede justificar la falta?
+Rectora: Sí, que suba la excusa médica en foto o PDF.
+Prof. Marín: Y con tres faltas sin justificar, se le avisa a coordinación.
+Diego: ¿Un acudiente ve a todos los estudiantes?
+Rectora: Jamás, cada acudiente ve únicamente a sus hijos.
+Prof. Marín: ¿Vamos a meter las notas también?
+Rectora: No, las notas siguen en la plataforma actual.
+Diego: ¿Cuánto tiempo guardamos las excusas?
+Rectora: No tengo idea, hay que averiguarlo con la Secretaría.

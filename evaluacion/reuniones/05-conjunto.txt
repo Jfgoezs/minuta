@@ -1,0 +1,11 @@
+Gloria (Administración): Quiero que los residentes reserven el salón social sin llamarme.
+Esteban: ¿Con qué condiciones?
+Gloria (Administración): Una reserva por apartamento al mes, y tienen que estar al día con la administración.
+Héctor (Vigilancia): A portería le debe llegar la lista de invitados.
+Esteban: ¿Cobran por el salón?
+Gloria (Administración): Sí, hay que pagar un depósito, pero el monto lo decide el consejo en la próxima asamblea.
+Héctor (Vigilancia): Los eventos terminan a las 11 de la noche.
+Gloria (Administración): Según el manual de convivencia, los eventos van hasta las 10 de la noche.
+Héctor (Vigilancia): Pues toca mirar cuál es la que vale.
+Esteban: ¿Quién aprueba las reservas?
+Gloria (Administración): Yo las apruebo o las rechazo, y al residente le llega la respuesta por correo.

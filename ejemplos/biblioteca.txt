@@ -1,0 +1,22 @@
+Laura (Biblioteca): Gracias por venir. Hoy los préstamos se anotan en un cuaderno, y cuando se llena o se pierde no sabemos quién tiene qué libro.
+Marcos (Sistemas): ¿Qué es lo primero que debería resolver el sistema?
+Laura (Biblioteca): Necesito registrar cada préstamo con el nombre del lector, el libro y la fecha.
+Marcos (Sistemas): ¿Y quién lo registra? ¿El lector puede hacerlo solo?
+Laura (Biblioteca): No, solo el personal de la biblioteca. Los lectores no registran nada.
+Marcos (Sistemas): Perfecto. ¿Por cuánto tiempo se presta un libro?
+Laura (Biblioteca): Son 15 días. Y nadie puede tener más de tres libros al mismo tiempo.
+Diana (Dirección): A mí me interesa ver cada mes cuáles son los libros más prestados, para decidir qué comprar.
+Marcos (Sistemas): ¿Ese reporte lo quiere en pantalla o para descargar?
+Diana (Dirección): Las dos cosas, en pantalla y en Excel.
+Laura (Biblioteca): Otra cosa: cuando alguien se atrasa hay que avisarle por correo. Hoy llamamos uno por uno y perdemos la mañana.
+Diana (Dirección): Y cobrarle una multa. El valor todavía no lo hemos definido, eso lo aprueba el comité.
+Marcos (Sistemas): Lo dejo anotado. ¿Los lectores pueden buscar libros por su cuenta?
+Laura (Biblioteca): Sí, que busquen por título o autor desde el celular y vean si está disponible, sin tener que iniciar sesión.
+Diana (Dirección): Ojo con algo, el reglamento nuevo dice que el préstamo es de 8 días.
+Laura (Biblioteca): Eso tendríamos que revisarlo, no me había llegado.
+Marcos (Sistemas): De mi parte, la búsqueda debe responder en menos de dos segundos. Si es lenta, nadie la usa.
+Laura (Biblioteca): Y si un lector tiene un préstamo vencido, no se le presta otro hasta que devuelva.
+Marcos (Sistemas): ¿Qué pasa con los datos de los lectores?
+Diana (Dirección): Los datos personales solo los puede ver el personal. Es un tema delicado.
+Marcos (Sistemas): Bien. ¿Para cuándo lo necesitan?
+Diana (Dirección): Idealmente antes de que empiece el semestre, pero después confirmamos la fecha.

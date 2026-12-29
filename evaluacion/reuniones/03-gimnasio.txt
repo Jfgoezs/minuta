@@ -1,0 +1,12 @@
+Camila: La gente entra sin haber pagado y nadie se da cuenta.
+Tomás: ¿Cómo quieren controlar la entrada?
+Camila: Con un código QR en el celular que se lea en la puerta.
+Raúl: Si la mensualidad está vencida, la puerta no abre.
+Camila: Pero démosles tres días de gracia después del vencimiento.
+Raúl: No, sin gracia, si está vencida no entra desde el primer día.
+Tomás: Lo anoto para que lo definan.
+Camila: Las clases grupales tienen cupo de 20 personas y se reservan antes.
+Raúl: Y quien reserve puede cancelar hasta dos horas antes.
+Tomás: ¿Algo más?
+Camila: Quiero saber a qué horas viene más gente, con una gráfica por hora.
+Raúl: Podríamos poner reconocimiento facial, como en las películas. Es chiste, qué pereza ese lío.

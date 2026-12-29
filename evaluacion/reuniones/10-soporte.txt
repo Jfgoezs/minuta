@@ -1,0 +1,12 @@
+Ricardo: Las solicitudes de soporte llegan por correo, por chat y por el pasillo.
+Elena: Un solo formulario, y que cada solicitud tenga un número para hacerle seguimiento.
+Ricardo: Las urgentes se responden en máximo una hora.
+Elena: ¿Quién decide si es urgente?
+Ricardo: El técnico, no el usuario, porque para ellos todo es urgente.
+Paco: Las solicitudes se cierran solas a los cinco días si el usuario no contesta.
+Elena: Que el usuario califique la atención cuando se cierre.
+Paco: Hay que entrar con la cuenta de la empresa, nada de otra contraseña.
+Ricardo: ¿Le ponemos un chat con inteligencia artificial?
+Elena: No nos metamos en eso todavía.
+Paco: ¿Y atendemos fines de semana?
+Ricardo: No está definido, depende de si contratan a alguien.
