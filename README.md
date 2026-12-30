@@ -21,7 +21,19 @@ El resultado se puede editar, exportar a Word y copiar en Markdown.
 
 `evaluacion/` tiene 10 reuniones ficticias con sus respuestas escritas a mano: requerimientos, contradicciones, pendientes y trampas (bromas y temas descartados). El puntaje lo calcula el código, no otra IA.
 
-Medición en curso con `gemini-helium`: **2 de 10 reuniones**. Todavía son muy pocas para hablar de un porcentaje de acierto.
+Medición en curso con `gemini-helium`, con **8 de 10 reuniones**:
+
+| Qué se mide | Resultado |
+| --- | --- |
+| Requerimientos y reglas encontrados | 42 de 42 |
+| Contradicciones detectadas | 3 de 3, ninguna falsa |
+| Temas por definir detectados | 5 de 5 |
+| Trampas evitadas | 5 de 5 |
+| Citas que existen en la reunión | 98 de 99; la otra se descartó |
+
+De 47 puntos generados, 2 no estaban en las respuestas. Revisados a mano, ambos son ciertos según la reunión.
+
+Son reuniones cortas, en español y escritas para este proyecto: el resultado no garantiza el mismo acierto en reuniones reales.
 
 ```bash
 npm run evaluar        # muestra lo ya medido, sin gastar cuota
