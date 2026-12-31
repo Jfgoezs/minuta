@@ -21,17 +21,17 @@ El resultado se puede editar, exportar a Word y copiar en Markdown.
 
 `evaluacion/` tiene 10 reuniones ficticias con sus respuestas escritas a mano: requerimientos, contradicciones, pendientes y trampas (bromas y temas descartados). El puntaje lo calcula el código, no otra IA.
 
-Medición en curso con `gemini-helium`, con **8 de 10 reuniones**:
+Resultado con `gemini-helium` en las **10 reuniones**:
 
 | Qué se mide | Resultado |
 | --- | --- |
-| Requerimientos y reglas encontrados | 42 de 42 |
-| Contradicciones detectadas | 3 de 3, ninguna falsa |
-| Temas por definir detectados | 5 de 5 |
-| Trampas evitadas | 5 de 5 |
-| Citas que existen en la reunión | 98 de 99; la otra se descartó |
+| Requerimientos y reglas encontrados | 52 de 52 |
+| Contradicciones detectadas | 4 de 4, ninguna falsa |
+| Temas por definir detectados | 6 de 6 |
+| Trampas evitadas | 7 de 7 |
+| Citas que existen en la reunión | 131 de 132; la otra se descartó |
 
-De 47 puntos generados, 2 no estaban en las respuestas. Revisados a mano, ambos son ciertos según la reunión.
+De 61 puntos generados, 4 no estaban en las respuestas. Revisados a mano, los cuatro son ciertos según la reunión, aunque uno es un tema por definir que quedó escrito como regla.
 
 Son reuniones cortas, en español y escritas para este proyecto: el resultado no garantiza el mismo acierto en reuniones reales.
 

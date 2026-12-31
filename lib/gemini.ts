@@ -2,7 +2,8 @@ import { GoogleGenAI } from '@google/genai';
 import { z } from 'zod';
 import { conRespaldo, ErrorModelo, type Modelo } from './modelo';
 
-const ESPERA_MS = 90_000;
+// Un paso normal tarda unos 20 s; esperar más solo retrasa el reintento
+const ESPERA_MS = 45_000;
 const MODELOS = 'gemini-helium,gemini-4-hydrogen';
 
 const esperar = (ms: number) => new Promise((resolver) => setTimeout(resolver, ms));
